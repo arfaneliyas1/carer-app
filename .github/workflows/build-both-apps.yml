@@ -41,14 +41,14 @@ jobs:
         ./gradlew assembleDebug
 
     - name: Upload Carer App Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: carer-app-debug
         path: carer_app/app/build/outputs/apk/debug/app-debug.apk
         retention-days: 30
 
     - name: Upload Controller App Artifact
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       with:
         name: controller-app-debug
         path: controller_app/app/build/outputs/apk/debug/app-debug.apk
